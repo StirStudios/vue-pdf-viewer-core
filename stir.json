@@ -1,7 +1,5 @@
 {
-  "parts": [
-    "nuxt"
-  ],
+  "parts": ["nuxt"],
   "stage": "tool",
   "deploy": "none"
 }
