@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.1
+
+- Build with Vite 8 and update the build tools, clearing known vulnerabilities in development dependencies. No changes to the component API or behaviour.
+- Raise the minimum `pdfjs-dist` to 4.10.38.
+
 ## 0.4.0
 
 - Add a `title` prop that prefixes the viewer, pages and toolbar accessible names, so pages with several viewers expose unique landmarks (axe `landmark-unique`).
