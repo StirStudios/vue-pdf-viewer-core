@@ -8,7 +8,13 @@
     "preview": "nuxt preview"
   },
   "dependencies": {
-    "nuxt": "^4.0.0",
+    "nuxt": "^4.7.1",
     "vue-pdf-viewer-core": "file:.."
+  },
+  "overrides": {
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.0.2"
+    },
+    "minimatch@10": "^11.0.8"
   }
 }
